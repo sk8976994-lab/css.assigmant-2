@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    background:#7d6adf;
+    color:white;
+    text-align:center;
+    padding:12px;
+    font-size:20px;
+}
+
+/* Categories */
+.categories{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:10px 40px;
+    background:#eee;
+}
+
+.cat{
+    text-align:center;
+    font-size:12px;
+}
+
+.cat img{
+    width:40px;
+}
+
+/* Banner */
+.banner{
+    background:#e5e9ff;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:40px;
+    margin:20px;
+    background-size: cover;}
+
+.banner-text h2{
+    font-size:36px;
+    letter-spacing:2px;
+}
+
+.banner-text p{
+    color:#777;
+}
+
+.cart{
+    width:150px;
+}
+
+/* Sales */
+.sales{
+    text-align:center;
+    margin:20px;
+}
+
+.sales h2{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#7d6adf;
+    color:white;
+    padding:8px;
+}
+
+td{
+    background:#ddd;
+    padding:8px;
+}
+
+del{
+    color:#555;
+}
+
+span{
+    color:#000;
+    font-weight:bold;
+}
+/* .saud{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-size: auto;
+} */
